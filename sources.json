@@ -1,0 +1,30 @@
+{
+  "duke3d-src": {
+    "url": "https://github.com/recrof/Duke3D-ESP32S3.git",
+    "commit": "9053c219c1dd87898fa5988ebbb68c951fbbe9fa"
+  },
+  "quake-src": {
+    "url": "https://github.com/recrof/Quake-ESP32S3.git",
+    "commit": "b4c8c22bae3298b98c02166116eaeb91a34ffc24"
+  },
+  "df-src": {
+    "url": "https://github.com/esp-cpp/TheForceEngine.git",
+    "commit": "6e9a038fd75bf57db43af6df28632a663d39f031"
+  },
+  "df-box": {
+    "url": "https://github.com/esp-cpp/esp-box-emu.git",
+    "commit": "7353f2dff9416347e4fc022ad5b7f4bbc71bd66d"
+  },
+  "desc-src": {
+    "url": "https://github.com/annejan/tanmatsu-descent.git",
+    "commit": "982d0bdcf77ee244674a3acf550b053e1c64f9a3"
+  },
+  "ign-src": {
+    "url": "https://github.com/xesf/ignition.git",
+    "commit": "b7244fc104df1d12abf140c5711492f4de681efd"
+  },
+  "mame-src": {
+    "url": "https://github.com/libretro/mame2000-libretro.git",
+    "commit": "181b42e5da0d2f0c7a2e59244f23633ed594de2e"
+  }
+}
